@@ -1,0 +1,84 @@
+# Global properties
+title-text: ""
+desktop-image: "background2.png"
+desktop-color: "#000000"
+terminal-font: "m5x7"
+terminal-box: "terminal_box_*.png"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
+# Line 1
++ label {
+  left = 0
+  top = 39%
+  width = 100%
+  align = "center"
+  text = "GNU GRAND UNIFIED BOOTLOADER VER 2.2"
+  color = "#F5C78E"
+  font = "m5x7"
+}
+
+# Line 2
+# + label {
+#  left = 0
+#  top = 8%+30 F5C78E
+#  width = 100%
+#  align = "center"
+#  text = "-Display 1-"
+#  color = "#B36400"
+#  font = "m5x7"
+# }
+
+# Line 3
++ label {
+  left = 0
+  top = 39%+30
+  width = 100%
+  align = "center"
+  text = "PLEASE SELECT SUB-OPERATING SYSTEM TO BOOT:"
+  color = "#F5C78E"
+  font = "m5x7"
+}
+
+# Boot menu
++ boot_menu {
+  left = 20%
+  top = 45%
+  width = 60%
+  height = 60%
+  item_font = "m5x7"
+  item_color = "#F28000"
+  selected_item_color = "#ffffff"
+  item_height = 48
+  item_spacing = 8
+  item_icon_space = 12
+  item_pixmap_style = "item_*.png"
+  selected_item_pixmap_style = "selected_item_*.png"
+}
+
+# Countdown message
++ label {
+  left = 0
+  top = 86%-25
+  width = 100%
+  align = "center"
+  id = "__timeout__"
+  text = "STANDBY FOR AUTOMATIC BOOT IN %d"
+  color = "#B36400"
+  font = "m5x7"
+}
+
+# Navigation keys hint 
++ label {
+  left = 0
+  top = 86%
+  width = 100%
+  align = "center"
+  # EN
+  text = "↑/↓ - NAVIGATE     C - COMMAND     ↲ - CONFIRM"
+  color = "#B36400"
+  font = "m5x7"
+}
